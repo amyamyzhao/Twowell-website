@@ -257,7 +257,7 @@ export default function Home() {
                   <h3>{family.title}</h3>
                   <p className="family-intro">{family.text}</p>
                   <div className="family-products family-range">
-                    <ul>{family.items.map((item) => <li key={item}>{item}</li>)}</ul>
+                    <ul>{family.items.map((item) => <li key={item}>{item === "Feminine Care Wipes" ? <a href="/case-studies/private-label-feminine-wipes" style={{ textDecoration: "underline", textUnderlineOffset: "0.18em" }}>Feminine Care Wipes · 10-count case study</a> : item}</li>)}</ul>
                   </div>
                   <a className="family-link" href="#contact">Build This Solution <Arrow /></a>
                 </div>

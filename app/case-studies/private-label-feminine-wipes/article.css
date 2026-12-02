@@ -1,0 +1,80 @@
+.tw-case { --case-navy: #0a2f55; --case-text: #233d4b; --case-line: #cbdedc; color: var(--case-text); background: #fff; font: 1rem/1.65 Arial, Helvetica, sans-serif; }
+.tw-case * { box-sizing: border-box; }
+.tw-case figure, .tw-case p, .tw-case h1, .tw-case h2, .tw-case h3 { margin: 0; }
+.tw-case a { color: inherit; }
+.tw-case a:focus-visible { outline: 3px solid #28746d; outline-offset: 4px; }
+.tw-case .case-wrap { width: min(73rem, calc(100% - 4rem)); margin: auto; }
+.case-header { background: #fff; border-bottom: 1px solid var(--case-line); }
+.case-header .case-wrap, .case-footer .case-wrap { display: flex; align-items: center; gap: 1.75rem; }
+.case-header .case-wrap { min-height: 4.7rem; }
+.case-logo { display: block; height: 4rem; width: auto; }
+.case-nav { margin-left: auto; font-size: 0.95rem; text-decoration: underline; text-underline-offset: 0.23em; }
+.tw-case .case-action { display: inline-flex; justify-content: center; align-items: center; min-height: 2.8rem; padding: .66rem 1.15rem; border-radius: .2rem; background: var(--case-navy); color: white; font-weight: 700; font-size: .95rem; text-decoration: none; }
+.tw-case .case-action:hover { background: #145978; }
+.case-hero { background: #edf5f0; border-bottom: 1px solid var(--case-line); }
+.case-hero-grid { display: grid; grid-template-columns: 1.18fr .82fr; align-items: center; gap: clamp(2rem, 5vw, 5rem); padding-block: clamp(2rem, 4.5vw, 4rem); }
+.case-kicker { color: #22625a; font-size: .87rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; }
+.tw-case h1 { max-width: 12.8em; margin-block: 1.1rem 1.35rem; color: var(--case-navy); font-size: clamp(2.7rem, 4.7vw, 4.5rem); line-height: 1.03; letter-spacing: -.052em; }
+.case-deck { max-width: 38rem; font-size: clamp(1.08rem, 1.4vw, 1.23rem); line-height: 1.6; }
+.tw-case h1 { text-wrap: balance; }
+.tw-case h1 span { white-space: nowrap; }
+.tw-case .case-byline { margin-top: 1.65rem; color: #36534e; font-size: .94rem; }
+.case-byline span { margin-inline: .45rem; }
+.case-cover { width: min(100%, 24rem); justify-self: end; }
+.case-cover img { display: block; width: 100%; height: auto; aspect-ratio: 0.90; object-fit: cover; object-position: 50% 54%; }
+.tw-case figcaption { display: block; margin-top: .65rem; color: #455e65; font-size: .9rem; line-height: 1.45; }
+.case-body { display: grid; grid-template-columns: minmax(11rem, 15rem) minmax(0, 46rem); gap: clamp(2rem, 6vw, 6rem); align-items: start; padding-block: clamp(2.8rem, 6vw, 5rem); }
+.case-contents { position: sticky; top: 2rem; border-top: .2rem solid #519789; padding-top: .9rem; display: grid; gap: .6rem; }
+.case-contents b { color: var(--case-navy); margin-bottom: .25rem; }
+.case-contents a { width: fit-content; font-size: .97rem; text-decoration: underline; text-decoration-color: #a2b6b8; text-underline-offset: .22em; }
+.case-story { min-width: 0; font-size: 1.09rem; }
+.case-story section { scroll-margin-top: 1.5rem; }
+.case-story section + section { margin-top: 3.2rem; padding-top: 2.5rem; border-top: 1px solid var(--case-line); }
+.tw-case h2 { color: var(--case-navy); font-size: clamp(1.65rem, 2.7vw, 2.45rem); line-height: 1.15; letter-spacing: -.035em; }
+.tw-case h3 { color: var(--case-navy); font-size: 1.2rem; line-height: 1.3; letter-spacing: -.015em; }
+.case-story p, .case-story figure { margin-top: 1.1rem; }
+.case-story table { border-collapse: collapse; width: 100%; margin-block: 1.6rem; font-size: 1rem; line-height: 1.4; text-align: left; }
+.case-story caption { text-align: left; font-size: .95rem; padding-bottom: .65rem; color: #455e65; }
+.case-story th, .case-story td { border-bottom: 1px solid var(--case-line); padding: .7rem .75rem; }
+.case-story thead { background: #eaf4f0; color: var(--case-navy); }
+.case-proofs { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); background: #f6f8f7; padding: 1.1rem; gap: 1rem; }
+.case-proofs img { width: 100%; height: clamp(13rem, 24vw, 20rem); object-fit: contain; background: #fff; }
+.case-photo-row { display: grid; grid-template-columns: minmax(0,.78fr) minmax(0,1fr); align-items: center; gap: 0 1.6rem; }
+.case-photo-row > img { display: block; width: 100%; height: auto; }
+.case-photo-row figcaption { grid-column: 1 / -1; }
+.case-photo-row ol { padding-left: 1.3em; margin: .75rem 0 0; }
+.case-photo-row li + li { margin-top: .55rem; }
+.case-photo-row p, .case-photo-row li { font-size: 1rem; }
+.case-story .case-rfq { background: #eaf4f0; padding: clamp(1.25rem, 3vw, 2.35rem); border-top: .2rem solid #519789; }
+.case-rfq .case-action { margin-top: 1.2rem; margin-right: 1.2rem; }
+.tw-case .case-text-link { display: inline-block; margin-top: .9rem; color: #155e60; text-decoration: underline; text-underline-offset: .2em; font-size: 1rem; }
+.tw-case .case-footer { padding: 1.5rem 0; color: #fff; background: var(--case-navy); font-size: .93rem; }
+.case-footer a:first-child { font-size: 1.2rem; font-weight: 700; }
+.case-footer a:last-child { margin-left: auto; text-decoration: underline; }
+@media (max-width: 52rem) {
+  .tw-case .case-wrap { width: min(100% - 2.5rem, 45rem); }
+  .case-body { display: block; }
+  .case-contents { position: static; display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; margin-bottom: 2rem; }
+  .case-contents b { flex-basis: 100%; }
+  .case-hero-grid { gap: 1.4rem; }
+}
+@media (max-width: 38rem) {
+  .tw-case .case-wrap { width: calc(100% - 2.25rem); }
+  .case-header .case-wrap { min-height: 3.9rem; gap: .8rem; justify-content: space-between; }
+  .case-logo { height: 3.3rem; }
+  .case-nav { display: none; }
+  .case-hero-grid { grid-template-columns: 1fr; padding-top: 1.6rem; gap: 1.3rem; }
+  .tw-case h1 { font-size: clamp(2.45rem, 9.7vw, 3.35rem); margin-block: .65rem .9rem; }
+  .tw-case .case-byline { margin-top: .85rem; }
+  .case-cover { justify-self: start; width: 100%; }
+  .case-cover img { aspect-ratio: 1.25; object-fit: contain; background: #d9e2dc; }
+  .case-body { padding-block: 2rem; }
+  .case-story th, .case-story td { padding: .6rem .35rem; }
+  .case-proofs { padding: .55rem; gap: .5rem; }
+  .case-photo-row { display: flex; flex-direction: column; align-items: stretch; }
+  .case-photo-row > img { align-self: start; width: min(100%, 20rem); }
+  .case-photo-row figcaption { order: 1; }
+  .case-photo-row > div { order: 2; margin-top: 1.25rem; }
+  .case-footer .case-wrap { flex-direction: column; align-items: flex-start; gap: .35rem; }
+  .case-footer a:last-child { margin-left: 0; }
+}
